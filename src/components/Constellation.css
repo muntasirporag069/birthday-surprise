@@ -1,0 +1,111 @@
+.constellation {
+  overflow: hidden;
+}
+
+.constellation__progress {
+  margin-top: 2.5rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  opacity: 0.75;
+}
+
+.constellation__stage {
+  margin-top: 1.5rem;
+  width: 100%;
+}
+
+.constellation__svg {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 800 / 460;
+  overflow: visible;
+}
+
+.constellation__line {
+  stroke: rgba(217, 168, 255, 0.28);
+  stroke-width: 1;
+  stroke-dasharray: 3 6;
+}
+
+.constellation__glow {
+  fill: rgba(217, 168, 255, 0.06);
+  transition: fill 0.5s ease;
+}
+
+.constellation__glow.is-found {
+  fill: rgba(217, 168, 255, 0.16);
+}
+
+.constellation__pulse {
+  fill: none;
+  stroke: rgba(255, 185, 214, 0.5);
+  stroke-width: 1;
+  animation: constellation-pulse 1.6s ease-out infinite;
+}
+
+@keyframes constellation-pulse {
+  0% { r: 8; opacity: 0.9; }
+  100% { r: 34; opacity: 0; }
+}
+
+.constellation__star {
+  fill: #fff;
+  cursor: pointer;
+  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.7));
+  transition: r 0.3s ease, fill 0.3s ease;
+}
+
+.constellation__star:hover,
+.constellation__star:focus-visible {
+  r: 9;
+  outline: none;
+}
+
+.constellation__star.is-found {
+  fill: var(--pink);
+}
+
+.constellation__star.is-active {
+  fill: var(--lavender);
+}
+
+.constellation__message-slot {
+  margin-top: 1rem;
+  min-height: 7.5rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.constellation__message {
+  width: min(30rem, 100%);
+  padding: 1.6rem 1.9rem;
+  text-align: center;
+  border-color: rgba(217, 168, 255, 0.28);
+}
+
+.constellation__message-label {
+  display: block;
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--lavender);
+  margin-bottom: 0.6rem;
+}
+
+.constellation__message-text {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+  line-height: 1.5;
+  color: var(--text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .constellation__pulse {
+    animation: none;
+    display: none;
+  }
+}
