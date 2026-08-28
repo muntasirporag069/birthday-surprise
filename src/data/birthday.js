@@ -86,7 +86,7 @@ export const birthday = {
       "Not just a message that disappears into a chat, but a tiny place you can come back to.",
       'Thank you for all the conversations, ridiculous moments, little memories, and all the times you made an ordinary day better without even realizing it.',
       "I hope this next chapter brings you the kind of happiness you don't have to chase.",
-      'I hope you laugh a lot, dream bigger, and remember just how loved and appreciated you are.',
+      'I hope you laugh a lot, dream bigger and remember just how loved and appreciated you are.',
       'Happy birthday.',
       'And yes... I spent an unreasonable amount of time making this.',
       'It was worth it.',
